@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Amplify Digital delivers powerful search engine marketing strategies that boost visibility and conversions. Partner with experts who turn clicks into customers.
+
+### Services
+https://example.com/services
+From SEO to paid ads, our integrated marketing communications services create cohesive campaigns that amplify your brand across every channel.
+
+### Case Studies
+https://example.com/case-studies
+Explore real results from our search engine marketing campaigns. See how we&#39;ve helped businesses like yours achieve measurable growth and ROI.
+
+### Contact
+https://example.com/contact
+Ready to amplify your digital presence? Contact our marketing agency today for a personalized consultation and discover how we can grow your business.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
